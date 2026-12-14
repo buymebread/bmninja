@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Free IB Business Management revision notes (SL and HL), organised by unit and lesson in syllabus order, plus the BM Toolkit.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="BMninja: IB Business Management revision notes">
+<meta property="og:description" content="Free IB Business Management revision notes (SL and HL), organised by unit and lesson in syllabus order, plus the BM Toolkit.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>BMninja</title>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:800;font-display:swap;src:url(inter-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Zilla Slab";font-style:italic;font-weight:700;font-display:swap;src:url(zilla-slab-latin-700-italic.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#ececec);--soft:light-dark(#555,#aaa);--line:light-dark(#dcdcdc,#333);--acc:#e8731a;--btn:light-dark(#000,#f2f2f2);--btnink:light-dark(#fff,#111);--card:light-dark(#fff6ee,#2a1e14);--tip:light-dark(#eef6ff,#14202c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}html{scroll-padding-top:72px}
+.logo{font-family:"Zilla Slab",Georgia,serif;font-style:italic;font-weight:700;letter-spacing:-.5px}
+.logo b{color:var(--acc);font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.bb{display:block;background:var(--btn);color:var(--btnink);text-decoration:none;text-align:center;padding:9px 14px;border-radius:4px;font-weight:500;margin:0 0 14px;border:2px solid var(--btn)}
+.bb:hover,.bb:focus-visible{background:var(--acc);border-color:var(--acc);color:#fff}
+.ob{display:block;border:2px solid var(--btn);border-radius:4px;padding:7px 12px;text-decoration:none;font-size:14px;margin:0 0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ob:hover{border-color:var(--acc);color:var(--acc)}
+.hl{display:inline-block;font-size:12px;font-weight:700;color:var(--acc);border:1.5px solid var(--acc);border-radius:3px;padding:0 5px;margin-left:6px;vertical-align:2px;line-height:1.4}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:#000;color:#fff}
+nav .wrap{display:flex;align-items:center;gap:8px;height:58px}
+nav .logo{font-size:26px;color:#fff;text-decoration:none;background:#fff;color:#000;padding:0 10px 0 8px;transform:skewX(-8deg);margin-right:auto;line-height:40px}
+nav .logo span{display:inline-block;transform:skewX(8deg)}
+.menu{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.menu>li{position:relative}
+.menu>li>a,.menu>li>button{display:block;background:none;border:0;color:#fff;font:600 15px Inter,sans-serif;padding:10px 11px;cursor:pointer;text-decoration:none;border-radius:4px}
+.menu>li>a:hover,.menu>li>button:hover,.menu>li:focus-within>button{color:var(--acc)}
+.dd{display:none;position:absolute;right:0;top:100%;background:var(--bg);color:var(--ink);min-width:290px;border:2px solid #000;border-radius:6px;padding:8px;list-style:none;margin:0;box-shadow:0 8px 24px #0003}
+.menu>li:hover .dd,.menu>li:focus-within .dd{display:block}
+.dd a{display:block;padding:6px 10px;text-decoration:none;font-size:14px;border-radius:4px}
+.dd a:hover{background:var(--card);color:var(--acc)}
+#burger{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:4px;font:700 14px Inter;padding:8px 12px;min-height:44px}
+#mob{display:none;background:var(--bg);border-bottom:3px solid #000;max-height:75vh;overflow:auto}
+#mob.open{display:block}
+#mob .wrap{padding:14px 20px}
+#mob h4{margin:14px 0 4px;color:var(--acc)}
+#mob a{display:block;padding:6px 0;text-decoration:none;font-size:15px;border-bottom:1px solid var(--line)}
+@media(max-width:940px){.menu{display:none}#burger{display:block}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#home"><span>BM<b>ninja</b></span></a>
+    <ul class="menu" id="menu"></ul>
+    <button id="burger" aria-expanded="false" aria-controls="mob">Menu</button>
+  </div>
+</nav>
+<div id="mob"><div class="wrap" id="mobin"></div></div>
+
+<style>
+main{min-height:70vh;padding-bottom:40px}
+.hero{text-align:center;padding:56px 0 20px}
+.hero h1{font-size:clamp(52px,11vw,112px);margin:0;line-height:1}
+.hero p{max-width:760px;margin:26px auto 0;font-size:17px}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin:46px 0}
+.ubtn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:104px;padding:12px;background:var(--acc);border:3px solid #000;border-radius:16px;color:#fff;text-decoration:none;font-family:"Zilla Slab",Georgia,serif;font-style:italic;font-weight:700;font-size:25px;line-height:1.1;text-shadow:0 1px 0 #0004;transition:transform .12s}
+.ubtn:hover{transform:translateY(-3px)}
+.ubtn small{display:block;font:600 13px Inter,sans-serif;font-style:normal;opacity:.9;margin-top:4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 60px;margin-top:20px}
+.h2{font-family:"Zilla Slab",Georgia,serif;font-style:italic;color:var(--acc);font-size:30px;text-align:center;margin:10px 0 18px}
+.notes{text-align:center;max-width:860px;margin:40px auto 0}
+.notes p{margin:10px 0}
+.log{border-left:3px solid var(--acc);padding:2px 0 2px 16px;margin:12px auto;max-width:620px;text-align:left;font-size:15px}
+</style>
+
+<style>
+.ptitle{text-align:center;font-size:clamp(34px,6vw,52px);line-height:1.08;margin:44px 0 10px;font-weight:800}
+.ptitle .n{font-family:"Zilla Slab",Georgia,serif;font-style:italic;color:var(--acc);margin-right:10px}
+.ptitle.acc{color:var(--acc)}
+.expect{font-style:italic;text-align:center;max-width:900px;margin:22px auto 40px;font-size:15px}
+.expect b{font-style:italic}
+.lesson{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;align-items:start}
+.side{position:sticky;top:78px}
+.side .cur{color:var(--acc);text-align:center;font-size:14px;margin:0 0 12px}
+article h3{font-size:20px;margin:34px 0 10px}
+article h3:first-child{margin-top:0}
+article p,article li{max-width:76ch}
+article ul,article ol{padding-left:22px}
+article li{margin:5px 0}
+.ex{font-style:italic;color:var(--soft)}
+.tip{background:var(--tip);border-left:4px solid #3d85c6;padding:12px 16px;margin:18px 0;border-radius:0 6px 6px 0;max-width:76ch}
+.tip strong:first-child{color:#3d85c6}
+.box{background:var(--card);border-left:4px solid var(--acc);padding:12px 16px;margin:18px 0;border-radius:0 6px 6px 0;max-width:76ch}
+.tbl{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+.diag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin:16px 0}
+.diag svg{width:100%;max-width:380px;height:auto}
+.diag svg text{font:13px Inter,sans-serif;fill:var(--ink)}
+.need h4{margin:0 0 6px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:46px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.pn a{font-weight:700;text-decoration:none;color:var(--acc)}
+.soon{border:2px dashed var(--line);border-radius:8px;padding:18px 20px;max-width:76ch}
+.defs dt{font-weight:700;margin-top:14px}
+.defs dd{margin:2px 0 0 0;max-width:76ch}
+.defs .from{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.lesson{grid-template-columns:1fr;gap:16px}.side{position:static;display:flex;flex-wrap:wrap;gap:8px}.side .bb,.side .ob{margin:0;flex:1 1 140px}.side .cur{width:100%;margin:6px 0 0;text-align:left}.diag{grid-template-columns:1fr}}
+</style>
+<main id="app" class="wrap"><p style="text-align:center;padding:60px 0">Loading BMninja…</p></main>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px;font-size:13px}
+footer p{margin:4px 0;max-width:720px}
+footer .r{text-align:right}
+</style>
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font-size:15px">Corrections and suggestions are reviewed with each update.</p>
+      <p>Updated 14 December 2026: all six units published.</p>
+      <p>BMninja is an independent revision resource. It is not affiliated with EcoNinja or BioNinja, and is not endorsed by the International Baccalaureate Organization. Use it alongside your textbook and class notes; where they differ, follow your teacher.</p>
+    </div>
+    <div class="r"><p class="logo" style="font-size:22px;margin:0">BM<b>ninja</b></p><p>© BMninja 2026</p></div>
+  </div>
+</footer>
+
+<script src="u2.js"></script><script src="u3.js"></script><script src="u4.js"></script><script src="u5.js"></script><script src="u6.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
